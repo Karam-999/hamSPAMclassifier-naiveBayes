@@ -43,11 +43,11 @@ hamSPAMclassifier-naiveBayes/
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Karam-999/hamSPAMclassifier-naiveBayes.git
 cd hamSPAMclassifier-naiveBayes
 ```
 
-### 2. Create and activate a virtual environment (recommended)
+### 2. Create and activate a virtual environment
 
 Windows PowerShell:
 
@@ -95,4 +95,4 @@ Example output from the current notebook run:
 
 ## License
 
-You can add a license file (for example, MIT) before publishing publicly on GitHub.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
